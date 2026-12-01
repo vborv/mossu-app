@@ -6,7 +6,7 @@ Mossu es una app para Android que te ayuda a registrar cómo está tu energía a
 
 Está pensada sobre todo para personas neurodivergentes (autismo, TDAH…), con fatiga o con energía limitada, y para cualquiera que necesite repartir sus fuerzas sin sentirse juzgada. Si conoces la «teoría de las cucharas», es la misma idea, en forma de batería.
 
-> Versión 0.2.0 · En español · Gratuita · Hecha por Utsiris Labs
+> Versión 0.2.1 · En español · Gratuita · Hecha por Utsiris Labs
 
 <p>
 <img src="capturas/mossu-mi-dia-claro.jpg" width="160" alt="Mi día en modo claro: la batería en reserva y la lista de registros del día">
@@ -42,7 +42,7 @@ Está pensada sobre todo para personas neurodivergentes (autismo, TDAH…), con 
 
 Necesitas Android 8.0 o superior.
 
-**Si ya tienes la versión 0.1.0:** la 0.2.0 no se instala encima, porque la app ha cambiado de firma. Desinstala primero la 0.1.0 y luego instala la 0.2.0. Al desinstalar se borran los registros que tenías: es un cambio de una sola vez. A partir de la 0.2.0, las versiones nuevas se instalan encima y conservan tus datos.
+**Si ya tienes la versión 0.1.0:** la 0.2.0 no se instala encima, porque la app ha cambiado de firma. Desinstala primero la 0.1.0 y luego instala la 0.2.1. Al desinstalar se borran los registros que tenías: es un cambio de una sola vez. A partir de la 0.2.0, las versiones nuevas se instalan encima y conservan tus datos.
 
 **Ojo:** desinstalar Mossu borra tus registros.
 
